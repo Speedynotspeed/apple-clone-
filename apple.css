@@ -1,0 +1,211 @@
+
+.navbar {
+    width: 100%;
+    height: 44px; 
+    background-color: rgba(251, 251, 253, 0.8); 
+    backdrop-filter: blur(20px); 
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    width: 100%;
+    max-width: 1000px; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+
+.nav-links a {
+    text-decoration: none;
+    color: #1d1d1f;
+    font-size: 12px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+}
+
+
+.hero-title {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 40px;
+    
+    
+    
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 44px;
+    background-color: #fff;
+    z-index: 9999; 
+    display: flex;
+    justify-content: center;
+}
+
+
+.mega-menu {
+    position: absolute; 
+    top: 44px; 
+    left: 0;
+    width: 100vw; 
+    background-color: #fbfbfd;
+    display: none; 
+    padding: 50px 0;
+    border-bottom: 1px solid #d2d2d7;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+.nav-item:hover .mega-menu {
+    display: block; 
+}
+
+
+.menu-content {
+    display: flex;
+    justify-content: center; 
+    gap: 100px; 
+    max-width: 1024px;
+    margin: 0 auto;
+}
+.meet{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.Learn{
+    cursor: pointer;
+    backdrop-filter: none;
+    background-attachment: scroll;
+    background-clip: border-box;
+    background-color: rgb(0, 113, 227);
+    background-image: none;
+    background-origin: padding-box;
+    background-position: 0% 0%;
+    background-repeat: repeat;
+    background-size: auto;
+
+    
+    border: 1px solid rgba(0, 0, 0, 0);
+    border-radius: 980px;
+
+    
+    box-sizing: content-box;
+    width: 87.2656px;
+    height: 20px;
+    padding: 11px 21px;
+    display: inline-block;
+
+    
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    direction: ltr;
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 20.0002px;
+    letter-spacing: -0.374px;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+
+    
+    z-index: 4;
+    pointer-events: all;
+    -webkit-font-smoothing: antialiased;
+}
+.Shop{
+    
+    display: inline-block;
+    box-sizing: content-box;
+    width: 96.8906px;
+    height: 20px;
+    min-width: 26px;
+    margin-left: 13px;
+    padding: 11px 21px;
+    cursor: pointer;
+    z-index: 4;
+
+    
+    background-color: rgba(0, 0, 0, 0);
+    background-image: none;
+
+   
+    border: 1px solid rgb(0, 102, 204);
+    border-radius: 980px;
+
+    
+    color: rgb(0, 102, 204);
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 20.0002px;
+    letter-spacing: -0.374px;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+
+    
+    -webkit-font-smoothing: antialiased;
+    pointer-events: all;
+}
+.apple-phoness {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+    width: 100%;
+    min-width: none;
+    background-image: url('phones.png'); 
+    background-size: contain; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #bebecc; 
+    height: 400px;
+}
+
+
+.phones-link {
+    display: none; 
+}
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.Learn, .Shop {
+    font-size: 17px;
+    font-weight: 400;
+    padding: 12px 22px; 
+    border-radius: 980px;
+    transition: all 0.3s ease;
+}
+
+
+.Learn:hover {
+    background-color: #0077ed;
+}
+
+.Shop:hover {
+    background-color: #0066cc;
+    color: #fff;
+}
+div{
+    height: 600px;
+}
